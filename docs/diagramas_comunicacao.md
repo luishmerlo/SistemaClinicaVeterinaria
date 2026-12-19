@@ -1,3 +1,4 @@
+### Agendar consulta
 ```mermaid
 graph LR
     R([R: Recepcionista])
@@ -17,6 +18,7 @@ graph LR
     RC -- "4.2: Valida a data e o horário" --> RC
     RC -- "4.3: [válido] create Consulta(id, animal, vet, dataHorario, obs)" --> C
 ```
+### Cancelar consulta
 ```mermaid
 graph LR
     R([R: Recepcionista])
@@ -40,6 +42,7 @@ graph LR
     RC -- "9.1: status := Verifica o status" --> C
     RC -- "9.2: [agendada] Atualiza o status" --> RC
 ```
+### Marcar consulta como realizada
 ```mermaid
 graph LR
     V([V: Veterinário])
