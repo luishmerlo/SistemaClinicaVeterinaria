@@ -16,9 +16,5 @@ public abstract class Funcionario {
         this.senha = senha;
     }
 
-    public String getId() {
-        return id;
-    }
-
     public abstract List<Consulta> visualizarConsultas(Agenda agenda);
 }
