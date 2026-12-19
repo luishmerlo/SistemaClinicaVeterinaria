@@ -2,7 +2,7 @@
 classDiagram
     class Funcionario {
         <<abstract>>
-        - id: int
+        - id: String
         - nome: String
         - telefone: String
         - login: String
